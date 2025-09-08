@@ -9,7 +9,7 @@ class UserModel extends Model
 {
     protected $table = 'users';
     protected $primaryKey = 'id';
-    protected $allowedFields = ['fullname', 'email', 'nohp', 'alamat', 'role', 'password'];
+    protected $allowedFields = ['fullname', 'email', 'nohp', 'alamat', 'role', 'password','status'];
     protected $useTimestamps = true;
     protected $createdField = 'created_at';
     protected $updatedField = 'updated_at';

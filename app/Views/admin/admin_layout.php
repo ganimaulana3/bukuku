@@ -17,6 +17,9 @@
     <script src="<?= base_url('assets/js/jquery-3.7.1.js'); ?>"></script>
     <!-- dataTables -->
     <link href="<?= base_url('assets/css/dataTables.bootstrap5.css'); ?>" rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 
 <body class="d-flex flex-column h-100">
@@ -34,6 +37,7 @@
                 <a class="list-group-item list-group-item-action list-group-item-light p-3 <?= (strtolower($title) == 'orders' ? 'active' : ''); ?>" href="/admin/orders"><i class="bi bi-cart-check-fill"></i> Order</a>
                 <a class="list-group-item list-group-item-action list-group-item-light p-3 <?= (strtolower($title) == 'produk' ? 'active' : ''); ?>" href="/admin/products"><i class="bi bi-bag-fill"></i> Produk</a>
                 <a class="list-group-item list-group-item-action list-group-item-light p-3 <?= (strtolower($title) == 'kategori' ? 'active' : ''); ?>" href="/admin/categories"><i class="bi bi-grid-fill"></i> Kategori</a>
+                <a class="list-group-item list-group-item-action list-group-item-light p-3 <?= (strtolower($title) == 'userlist' ? 'active' : ''); ?>" href="/admin/userlist"><i class="bi bi-people-fill"></i> Userlist</a>
                 <a class="list-group-item list-group-item-action list-group-item-light p-3 <?= (strtolower($title) == 'profil' ? 'active' : ''); ?>" href="/profil"><i class="bi bi-person-circle"></i> Profil</a>
                 <a class="list-group-item list-group-item-action list-group-item-light p-3" href="#!" data-bs-toggle="modal" data-bs-target="#logoutModal"><i class="bi bi-box-arrow-right"></i> Logout</a>
             </div>

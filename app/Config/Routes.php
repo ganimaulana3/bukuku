@@ -51,6 +51,11 @@ $routes->group('', ['filter' => 'authcheck:admin'], function ($routes) {
     $routes->get('/admin/categories', 'Product::categories');
     $routes->post('/admin/category/add', 'Product::add_category');
     $routes->post('/admin/category/edit/(:num)', 'Product::update_category/$1');
+
+    $routes->get('/admin/userlist', 'UserList::index');
+    $routes->post('/admin/add_user', 'UserList::add');
+    $routes->post('/admin/update_user', 'UserList::update');
+    $routes->get('/admin/hapus_user/(:num)', 'UserList::hapus/$1');
 });
 
 $routes->group('', ['filter' => 'authcheck:user,admin'], function ($routes) {
